@@ -1,0 +1,5 @@
+name: ai_virtual_tv_network_operations
+title: AI 虛擬電視網絡營運 AI Virtual TV Network Operations
+description: 多頻道 AI 虛擬電視網絡營運：統一網絡規則、節目表、存貨門檻、上載配額、播出死線、突發分級、主播一致性同稿件把關。
+category: Media
+include_in_prompt: true
